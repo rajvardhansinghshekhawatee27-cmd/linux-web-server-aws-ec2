@@ -1,0 +1,13 @@
+[Unit]
+Description=DevOps Demo Application
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/devops-app
+ExecStart=/usr/bin/python3 /opt/devops-app/app.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
